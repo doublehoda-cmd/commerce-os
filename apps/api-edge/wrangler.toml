@@ -1,0 +1,11 @@
+name = "commerce-api"
+main = "src/index.ts"
+compatibility_date = "2026-05-19"
+
+# 👈 الصق هنا الـ Account ID الذي نسخته من يمين لوحة تحكم كلو د فلير
+account_id = "641d9cf9dabb94161c2d417064955995" 
+
+[vars]
+# تخبير السيرفر بكيفية الاتصال بالخزنة السحرية حياً
+SUPABASE_URL = "https://lmuvhqinrspwdzvvovgi.supabase.co"
+SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxtdXZocWlucnNwd2R6dnZvdmdpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzkxNDgwMzMsImV4cCI6MjA5NDcyNDAzM30.uApPT6EA8fCaqZ9JYTkfCE6rHcORTh4ZRTav1c-kY2E"

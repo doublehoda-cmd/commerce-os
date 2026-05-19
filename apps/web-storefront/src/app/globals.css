@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-dark text-slate-100 antialiased font-sans selection:bg-brand-primary selection:text-white;
+  }
+}
+
+/* 💠 استخراج وتوحيد العناصر البصرية المتكررة لمنع تلوين الأكواد */
+@layer components {
+  
+  /* كارت الخلفية الموحد للوحات التحكم وصفحات الدخول */
+  .cos-card {
+    @apply bg-brand-surface border border-brand-border rounded-enterprise p-6 shadow-xl;
+  }
+
+  /* الحقل النصي الموحد لإدخال البيانات بأعلى معايير الـ UX */
+  .cos-input {
+    @apply w-full bg-brand-dark border border-brand-border rounded-enterprise px-4 py-3 text-sm text-white focus:outline-none focus:border-brand-primary transition-colors placeholder:text-slate-500;
+  }
+
+  /* الزر الرئيسي التفاعلي الموحد للمنصة */
+  .cos-btn-primary {
+    @apply w-full bg-brand-primary hover:bg-brand-primaryHover disabled:bg-indigo-800/50 text-white font-bold text-sm py-3.5 rounded-enterprise transition duration-150 shadow-lg flex justify-center items-center cursor-pointer;
+  }
+
+  /* التسمية العلوية الموحدة للحقول */
+  .cos-label {
+    @apply block text-xs font-bold text-slate-400 mb-1.5;
+  }
+}
